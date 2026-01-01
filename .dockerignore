@@ -1,0 +1,15 @@
+venv/
+*.pyc
+*.pyo
+__pycache__/
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+.env
+.coverage
+htmlcov/
+.idea/
+.DS_Store
+
+
